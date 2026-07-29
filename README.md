@@ -128,15 +128,7 @@ The project is divided into multiple analytical modules.
 ### 📌 Order Growth
 
 <p align="center">
-<img src="images/order_growth.png" width="75%">
-</p>
-
----
-
-### 📌 Payment Analysis
-
-<p align="center">
-<img src="images/payment_types.png" width="75%">
+<img src="images/order_growth_over_years.png" width="75%">
 </p>
 
 ---
@@ -144,7 +136,7 @@ The project is divided into multiple analytical modules.
 ### 📌 Delivery Performance
 
 <p align="center">
-<img src="images/delivery_time.png" width="75%">
+<img src="images/Distribution_of_delivery_time.png" width="75%">
 </p>
 
 ---
@@ -152,7 +144,7 @@ The project is divided into multiple analytical modules.
 ### 📌 Customer Distribution
 
 <p align="center">
-<img src="images/customer_distribution.png" width="75%">
+<img src="images/Customer_distribution_by_state.png" width="75%">
 </p>
 
 ---
@@ -160,24 +152,11 @@ The project is divided into multiple analytical modules.
 ### 📌 Seasonality
 
 <p align="center">
-<img src="images/seasonality.png" width="75%">
+<img src="images/Monthly_order_seasonality.png" width="75%">
 </p>
 
 ---
 
-# 📊 Power BI Dashboard
-
-<p align="center">
-<img src="images/dashboard_preview.png" width="90%">
-</p>
-
-Interactive dashboard available in:
-
-```
-dashboard/Target_Brazil_Dashboard.pbix
-```
-
----
 
 # 💡 Key Business Insights
 
@@ -279,12 +258,5 @@ git clone https://github.com/yourusername/Target-Brazil-Ecommerce-Analysis.git
 
 **Gajendra Singh**
 
-Data Analyst | SQL | Python | Power BI | Tableau
 
-LinkedIn: *(Add your profile)*
 
-GitHub: *(Add your GitHub profile)*
-
----
-
-## ⭐ If you found this project helpful, consider giving it a Star.
