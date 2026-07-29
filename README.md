@@ -1,7 +1,7 @@
 # 🛒 Target Brazil E-commerce Analysis
 
 <p align="center">
-  <img src="images/project_banner.png" width="100%">
+  <img src="images/images/target_brazil_ecommerce_banner.png" width="100%">
 </p>
 
 ## 📌 Project Overview
